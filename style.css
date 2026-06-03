@@ -76,8 +76,15 @@ body {
 
 /* ===================== Hero ===================== */
 .hero {
-  background: linear-gradient(135deg, var(--primary-dark) 0%, #1976d2 55%, #42a5f5 100%);
-  padding: 64px 24px;
+  background-image:
+    linear-gradient(135deg, rgba(13,71,161,0.78) 0%, rgba(25,118,210,0.72) 50%, rgba(66,165,245,0.68) 100%),
+    url('images/bg.jpg');
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+  /* bg.jpg がない場合のフォールバック */
+  background-color: var(--primary-dark);
+  padding: 80px 24px;
   text-align: center;
 }
 
