@@ -111,7 +111,7 @@ const schools = [
       en: ["Top university placements", "Strong sports & arts programs", "Large campus"],
       zh: ["顶尖大学录取率高", "体育艺术项目丰富", "校园宽阔"],
     },
-    website: "#",
+    website: "https://www.asij.ac.jp",
   },
   {
     id: 2, country: "japan",
@@ -131,7 +131,7 @@ const schools = [
       en: ["British curriculum", "Cambridge certified", "IGCSE & A-Level"],
       zh: ["英国课程体系", "剑桥认证", "IGCSE和A-Level"],
     },
-    website: "#",
+    website: "https://www.bst.ac.jp",
   },
   {
     id: 3, country: "japan",
@@ -151,7 +151,7 @@ const schools = [
       en: ["Full IB continuum (PYP, MYP, DP)", "Multicultural community", "Scenic Yokohama location"],
       zh: ["IB全课程（PYP·MYP·DP）", "多元文化社区", "横滨优美环境"],
     },
-    website: "#",
+    website: "https://www.yis.ac.jp",
   },
   {
     id: 4, country: "japan",
@@ -171,7 +171,7 @@ const schools = [
       en: ["IB World School", "Beautiful Kobe campus", "Small class sizes"],
       zh: ["IB认证世界学校", "神户美丽校园", "小班制教学"],
     },
-    website: "#",
+    website: "https://www.canacad.ac.jp",
   },
   {
     id: 5, country: "japan",
@@ -191,7 +191,7 @@ const schools = [
       en: ["IB World School", "Diverse community", "Nature-rich Minoh environment"],
       zh: ["IB世界学校认证", "多元化社区", "箕面自然优美环境"],
     },
-    website: "#",
+    website: "https://www.senri.ed.jp",
   },
   {
     id: 6, country: "japan",
@@ -211,7 +211,7 @@ const schools = [
       en: ["English/Japanese bilingual", "Small community feel", "Prime Minato-ku location"],
       zh: ["英日双语教育", "小班制社区", "港区优越地段"],
     },
-    website: "#",
+    website: "https://www.nishimachi.ac.jp",
   },
   {
     id: 13, country: "japan",
@@ -231,7 +231,7 @@ const schools = [
       en: ["Boys-only international Catholic school", "Strong university counseling", "Rich sports & club activities"],
       zh: ["男校（国际天主教学校）", "大学升学指导完善", "体育社团活动丰富"],
     },
-    website: "#",
+    website: "https://www.smis.ac.jp",
   },
   {
     id: 14, country: "japan",
@@ -251,7 +251,7 @@ const schools = [
       en: ["Small, close-knit community", "English/Japanese bilingual approach", "Convenient Shibuya/Yoyogi location"],
       zh: ["小班制温馨校园", "英日双语教学", "涩谷代代木便利地段"],
     },
-    website: "#",
+    website: "https://yoyogi-is.com/",
   },
   // ---- China ----
   {
@@ -272,7 +272,7 @@ const schools = [
       en: ["Prestigious British heritage", "State-of-the-art facilities", "IB & A-Level"],
       zh: ["英国名校传统", "顶尖教学设施", "IB和A-Level课程"],
     },
-    website: "#",
+    website: "https://beijing.dulwich.org",
   },
   {
     id: 8, country: "china",
@@ -292,7 +292,7 @@ const schools = [
       en: ["Full IB continuum", "Large campus", "Strong community culture"],
       zh: ["IB全课程", "宽阔校园", "强大社区文化"],
     },
-    website: "#",
+    website: "https://www.wab.edu",
   },
   {
     id: 9, country: "china",
@@ -312,7 +312,7 @@ const schools = [
       en: ["One of China's largest American schools", "Excellent sports facilities", "Rich extracurriculars"],
       zh: ["中国最大美国学校之一", "出色的体育设施", "丰富的课外活动"],
     },
-    website: "#",
+    website: "https://www.isb.bj.edu.cn",
   },
   {
     id: 10, country: "china",
@@ -332,7 +332,7 @@ const schools = [
       en: ["Largest American school in China", "Two campuses (Puxi & Pudong)", "Extensive AP course offerings"],
       zh: ["中国规模最大的美国学校", "浦西浦东两个校区", "丰富的AP课程"],
     },
-    website: "#",
+    website: "https://www.saschina.org",
   },
   {
     id: 11, country: "china",
@@ -352,7 +352,7 @@ const schools = [
       en: ["Christian-based education", "Nurturing environment", "Strong academic foundation"],
       zh: ["基督教教育理念", "温馨学习环境", "扎实的学术基础"],
     },
-    website: "#",
+    website: "https://www.ciss.com.cn",
   },
   {
     id: 12, country: "china",
@@ -372,7 +372,7 @@ const schools = [
       en: ["Multiple campuses", "Diverse community", "Both IB & AP tracks"],
       zh: ["多个校区", "多元化社区", "IB和AP双轨制"],
     },
-    website: "#",
+    website: "https://www.scis-china.org",
   },
 ];
 
