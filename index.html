@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>インターナショナルスクール比較</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="header">
+    <div class="header-inner">
+      <div class="logo">
+        <span class="logo-globe">🌏</span>
+        <span class="logo-text" data-i18n="siteTitle"></span>
+      </div>
+      <div class="lang-switcher">
+        <button class="lang-btn active" data-lang="ja">日本語</button>
+        <button class="lang-btn" data-lang="en">EN</button>
+        <button class="lang-btn" data-lang="zh">中文</button>
+      </div>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="hero-inner">
+      <h1 class="hero-title" data-i18n="heroTitle"></h1>
+      <p class="hero-desc" data-i18n="heroDesc"></p>
+    </div>
+  </section>
+
+  <section class="filters-section">
+    <div class="filters-inner">
+      <div class="filter-group">
+        <span class="filter-label" data-i18n="filterCountry"></span>
+        <div class="filter-btns">
+          <button class="filter-btn active" data-filter="country" data-value="all"       data-i18n="all"></button>
+          <button class="filter-btn"        data-filter="country" data-value="japan"     data-i18n="japan"></button>
+          <button class="filter-btn"        data-filter="country" data-value="china"     data-i18n="china"></button>
+        </div>
+      </div>
+      <div class="filter-group">
+        <span class="filter-label" data-i18n="filterCurriculum"></span>
+        <div class="filter-btns">
+          <button class="filter-btn active" data-filter="curriculum" data-value="all"      data-i18n="all"></button>
+          <button class="filter-btn"        data-filter="curriculum" data-value="IB">IB</button>
+          <button class="filter-btn"        data-filter="curriculum" data-value="American" data-i18n="american"></button>
+          <button class="filter-btn"        data-filter="curriculum" data-value="British"  data-i18n="british"></button>
+        </div>
+      </div>
+      <div class="filter-group">
+        <span class="filter-label" data-i18n="filterSort"></span>
+        <select class="sort-select" id="sort-select">
+          <option value="name"         data-i18n="sortName"></option>
+          <option value="tuition-asc"  data-i18n="sortTuitionAsc"></option>
+          <option value="tuition-desc" data-i18n="sortTuitionDesc"></option>
+        </select>
+      </div>
+    </div>
+  </section>
+
+  <div class="result-bar">
+    <div class="result-inner">
+      <span class="result-count">
+        <strong id="school-count">12</strong>
+        <span data-i18n="schoolsShowing"></span>
+      </span>
+    </div>
+  </div>
+
+  <main class="cards-grid" id="cards-grid"></main>
+
+  <footer class="footer">
+    <div class="footer-inner">
+      <p class="footer-note" data-i18n="footerNote"></p>
+      <p class="footer-copy">© 2026 International School Comparison</p>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>
